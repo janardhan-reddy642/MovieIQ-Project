@@ -3,6 +3,6 @@ numpy
 matplotlib
 seaborn
 scipy
-scikit-learn
+scikit-learn==1.9.1
 streamlit
 joblib
